@@ -1,0 +1,189 @@
+/* ===============================
+   FOOTER — HARD FIXED
+================================ */
+
+.footer {
+    background: #0b0b0b;
+    color: #d1d1d1;
+    padding: 48px var(--container-pad) 18px;
+}
+
+/* ===============================
+   MAIN GRID
+================================ */
+.footer-inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr 1fr auto;
+    gap: 36px;
+    align-items: start;
+}
+
+/* ===============================
+   BRAND
+================================ */
+.footer-brand .logo {
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.footer-brand .logo span {
+    color: var(--color-primary);
+}
+
+.foot-note {
+    font-size: 14px;
+    color: #9a9a9a;
+    line-height: 1.55;
+    max-width: 300px;
+}
+
+/* Socials */
+.footer-socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.footer-socials img {
+    width: 24px;
+    height: 24px;
+    opacity: 0.7;
+}
+
+/* ===============================
+   COLUMNS
+================================ */
+.footer-col h4 {
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col li {
+    margin-bottom: 8px;
+}
+
+.footer-col a {
+    font-size: 14px;
+    color: #b5b5b5;
+    text-decoration: none;
+}
+
+/* Address */
+.footer-address {
+    font-size: 14px;
+    color: #b5b5b5;
+    line-height: 1.5;
+}
+
+/* ===============================
+   MAP — SMALL, RIGHT
+================================ */
+.footer-map-container {
+    justify-self: end;
+}
+
+.map-card {
+    width: 190px;
+    background: linear-gradient(180deg, #1a1a1a, #0e0e0e);
+    border-radius: 14px;
+    padding: 16px;
+    text-align: center;
+}
+
+.map-pin {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.map-title {
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.map-address {
+    font-size: 13px;
+    color: #b5b5b5;
+    line-height: 1.45;
+}
+
+.map-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 13px;
+    color: var(--color-primary);
+}
+
+/* ===============================
+   FOOTER BOTTOM — ACTUALLY CENTERED
+================================ */
+
+/* Works whether footer-bottom is
+   inside OR outside footer-inner */
+.footer-bottom {
+    grid-column: 1 / -1; /* 🚀 FORCE FULL WIDTH */
+    width: 100%;
+    max-width: var(--max-width);
+    margin: 28px auto 0;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    color: #8a8a8a;
+    margin: 0 auto;
+}
+
+/* ===============================
+   TABLET
+================================ */
+@media (max-width: 1024px) {
+    .footer-inner {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px;
+    }
+
+    .footer-map-container {
+        justify-self: start;
+    }
+}
+
+/* ===============================
+   MOBILE — NO DEAD SPACE
+================================ */
+@media (max-width: 640px) {
+    .footer {
+        padding: 36px 20px 14px;
+    }
+
+    .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .map-card {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .footer-bottom {
+        margin-top: 24px;
+    }
+}

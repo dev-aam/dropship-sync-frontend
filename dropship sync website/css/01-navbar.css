@@ -1,0 +1,391 @@
+/* =========================================================
+   01-navbar.css
+   Navbar, logo, nav menu, hamburger, mobile menu
+   ========================================================= */
+
+/* ===============================
+   Navbar wrapper
+   =============================== */
+.navbar {
+  position: fixed;
+  top: 18px;
+  left: 0;
+  right: 0;
+
+  display: flex;
+  justify-content: center;
+  z-index: 999;
+
+  padding: 8px 18px;
+  pointer-events: auto;
+}
+
+/* ===============================
+   Inner container
+   =============================== */
+.nav-inner {
+  width: 100%;
+  max-width: var(--max-width);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  padding: 12px 28px;
+
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border-radius: var(--navbar-radius);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* ===============================
+   Logo
+   =============================== */
+.logo-img {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img img {
+  height: 42px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--color-light);
+}
+
+.logo span {
+  color: var(--color-primary);
+}
+
+/* ===============================
+   Navigation menu
+   =============================== */
+.nav-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+
+  gap: 34px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-menu a {
+  color: var(--color-light);
+  font-weight: 500;
+  font-size: 16px;
+
+  padding: 6px 0;
+  opacity: 0.95;
+
+  transition:
+    color var(--ease-fast),
+    opacity var(--ease-fast);
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+  color: var(--color-primary);
+}
+
+/* ===============================
+   Right-side actions
+   =============================== */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Icon button */
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 36px;
+  height: 36px;
+  padding: 8px;
+
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  color: var(--color-light);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.icon-btn:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+/* ===============================
+   Buttons
+   =============================== */
+.btn {
+  background-color: #f5f5f5;
+  border: none;
+  border-radius: 999px;
+
+  padding: 10px 18px;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: var(--color-primary);
+  color: var(--color-text-dark);
+
+  font-family: var(--font-display);
+  font-weight: 700;
+
+  transition:
+    filter var(--ease-fast),
+    transform var(--ease-fast);
+}
+
+.btn.primary:hover {
+  filter: brightness(0.95);
+  transform: translateY(-1px);
+}
+
+.btn.secondary {
+  background-color: var(--color-light);
+  color: var(--color-dark);
+
+  font-weight: 700;
+  border-radius: 999px;
+
+  transition:
+    background 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease;
+}
+
+.btn.secondary:hover {
+  filter: brightness(0.95);
+  transform: translateY(-1px);
+}
+
+/* ===============================
+   Inverted navbar variant
+   =============================== */
+.navbar .logo,
+.navbar .nav-menu a,
+.navbar .icon-btn,
+.navbar .btn.primary {
+  transition:
+    color var(--ease-medium),
+    background var(--ease-medium),
+    border-color var(--ease-medium);
+}
+
+.navbar.navbar--inverted .logo,
+.navbar.navbar--inverted .nav-menu a,
+.navbar.navbar--inverted .icon-btn,
+.navbar.navbar--inverted .btn.primary {
+  color: #212121 !important;
+}
+
+.navbar.navbar--inverted .icon-btn {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  color: #212121;
+}
+
+.navbar.navbar--inverted .btn.primary {
+  background: var(--color-primary);
+  color: #000;
+}
+
+.navbar.navbar--inverted .hamburger {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(0, 0, 0, 0.06);
+}
+
+.navbar.navbar--inverted .hamburger .bar {
+  background: var(--color-dark);
+}
+
+/* ===============================
+   Hamburger (mobile)
+   =============================== */
+.hamburger {
+  display: none;
+
+  width: 44px;
+  height: 38px;
+  padding: 6px;
+
+  border-radius: 10px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+
+  cursor: pointer;
+}
+
+.hamburger .bar {
+  display: block;
+  width: 22px;
+  height: 2px;
+
+  background: var(--color-light);
+  border-radius: 2px;
+
+  transition:
+    transform 240ms var(--ease-medium),
+    opacity 200ms var(--ease-fast);
+
+  transform-origin: center;
+}
+
+.hamburger.open .bar:nth-child(1) {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.hamburger.open .bar:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0.7);
+}
+
+.hamburger.open .bar:nth-child(3) {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+/* ===============================
+   Mobile menu
+   =============================== */
+.mobile-menu {
+  position: absolute;
+  top: calc(var(--navbar-height) + 14px);
+  left: 50%;
+
+  transform:
+    translateX(-50%) translateY(-6px) scaleY(0.98);
+
+  transform-origin: top center;
+
+  width: calc(100% - 28px);
+  max-width: 720px;
+
+  background: #f5f5f5;
+  color: #111;
+
+  border-radius: 10px;
+  padding: 14px 12px;
+
+  border: 1px solid rgba(16, 16, 16, 0.06);
+  box-shadow: 0 20px 60px rgba(13, 13, 13, 0.25);
+
+  z-index: 1200;
+
+  opacity: 0;
+  pointer-events: none;
+
+  transition:
+    transform 260ms cubic-bezier(.2, .9, .25, 1),
+    opacity 200ms ease;
+}
+
+.mobile-menu.open {
+  transform: translateX(-50%) translateY(0) scaleY(1);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* ===============================
+   Mobile menu content
+   =============================== */
+.mobile-menu .menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 4px 6px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mobile-menu .menu-list a,
+.mobile-menu .menu-list button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 14px 12px;
+  border-radius: 6px;
+
+  color: #111;
+  text-decoration: none;
+
+  font-family: var(--font-display);
+  font-weight: 600;
+
+  background: transparent;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+
+  transition:
+    background 180ms ease,
+    color 160ms ease;
+}
+
+.mobile-menu .menu-list a:hover {
+  background: rgba(0, 0, 0, 0.03);
+  color: var(--color-primary);
+}
+
+/* CTA buttons layout (Log In + Sign Up) */ 
+.mobile-menu .menu-cta {
+  margin-top: 14px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.mobile-menu .menu-cta .btn {
+  min-width: 120px;
+}
+
+.mobile-menu .menu-cta .btn.primary .btn.secondary.menu{
+  width: 160px;
+  padding: 10px 16px;
+}
+
+/* ===============================
+   Desktop safety
+   =============================== */
+@media (min-width: 769px) {
+
+  .mobile-menu,
+  .mobile-menu.open {
+    display: none !important;
+    opacity: 0 !important;
+    transform: none !important;
+    pointer-events: none !important;
+  }
+}
+
+/* ===============================
+   Utility
+   =============================== */
+.hamburger.force-show {
+  display: inline-flex !important;
+}

@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DropShipSync — Home</title>
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Manrope:wght@400;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Modular CSS files-->
+    <link rel="stylesheet" href="./css/00-base.css">
+    <link rel="stylesheet" href="./css/01-navbar.css">
+    <link rel="stylesheet" href="./css/02-hero.css">
+    <link rel="stylesheet" href="./css/06-carousel.css">
+    <link rel="stylesheet" href="./css/03-components.css">
+    <link rel="stylesheet" href="./css/04-responsive.css">
+    <link rel="stylesheet" href="./css/05-pricing-section.css">
+    <link rel="stylesheet" href="./css/07-path-to-profit.css">
+    <link rel="stylesheet" href="./css/08-footer.css">
+
+</head>
+
+<body>
+
+        <!-- ========== NAVBAR========== -->
+        <header class="navbar" role="navigation" aria-label="Primary">
+            <div class="nav-inner">
+                <div class="nav-left" style="display:flex;align-items:center;gap:12px;">
+                    <a class="logo-img" href="index.html">
+                        <img src="./assets/dropship.png" alt="DropShipSync Logo" />
+                    </a>
+                </div>
+
+                <!-- Desktop nav -->
+                <nav class="nav-menu" role="menubar" aria-label="Primary menu">
+                    <a href="./index.html" role="menuitem">Home</a>
+                    <a href="about.html" role="menuitem">About Us</a>
+                    <!-- <a href="services.html" role="menuitem">Services</a> -->
+                    <!-- <a href="features.html" role="menuitem">Features</a> -->
+                    <a href="./simple-contact.html" role="menuitem">Contact Us</a>
+                </nav>
+
+                <!-- Right actions + hamburger -->
+                <div class="nav-actions" style="display:flex;align-items:center;gap:10px;">
+                    <button class="btn secondary">Log In</button>
+                    <button class="btn primary">Sign Up</button>
+
+                    <!-- hamburger (mobile) -->
+                    <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- mobile menu -->
+        <div id="mobileMenu" class="mobile-menu" role="dialog" aria-hidden="true" aria-label="Mobile navigation">
+            <nav>
+                <ul class="menu-list" id="mobileMenuList">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="./simple-contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        
+            <div class="menu-cta">
+                <button class="btn secondary menu" id="mobileLogin">Log In</button>
+                <button class="btn primary" id="mobileSignup">Sign Up</button>
+            </div>
+        </div>
+        </header>
+
+        <main>
+
+
+            <!-- Carousel 1 -->
+
+        <section class="creative-carousal--hero">
+            <div class="carousel-slider swiper-container-horizontal">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide" data-background="https://i.ibb.co/nNggbhf5/joshua-earle-njz0-Tt-Rszo-unsplash.jpg"
+                        style="background-image: url(https://shipsigma.com/hs-fs/hubfs/What%20is%20small%20parcel%20delivery.jpg?height=630&name=What%20is%20small%20parcel%20delivery.jpg);">
+                        <div class="inner">
+                            <h2>Trusted Supplier<br> Network</h2>
+                            <a href="#">DISCOVER CASE</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" data-background="https://i.ibb.co/jPhPjG6W/roxy-aln-A7-Fq-Nh-YQm-TA-unsplash.jpg"
+                        style="background-image: url(https://images.unsplash.com/photo-1709715357520-5e1047a2b691?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YnVzaW5lc3MlMjBtZWV0aW5nfGVufDB8fDB8fHww);">
+                        <div class="inner">
+                            <h2>Faster Fulfillment</h2>
+                            <a href="#">DISCOVER CASE</a>
+                        </div>
+                    </div>
+                    <!-- <div class="swiper-slide" data-background="https://unsplash.com/photos/laptop-computer-on-glass-top-table-hpjSkU2UYSU"
+                        style="background-image: url(https://unsplash.com/photos/laptop-computer-on-glass-top-table-hpjSkU2UYSU);">
+                        <div class="inner">
+                            <h2></h2>
+                            <a href="#">DISCOVER CASE</a>
+                        </div>
+                    </div> -->
+                    <div class="swiper-slide"
+                        data-background="https://i.ibb.co/zVy2cXdt/tasso-mitsarakis-Uz-KR8v86-QTM-unsplash.jpg"
+                        style="background-image: url(https://lh5.googleusercontent.com/93JZzdiQ-7P6FLRJUWhJKOKxZk7AqdfcrY3KOgaUQWnLAomHXnO49nXHba-p43aOamQPmCYJ8QsM_SNji6J_wf--IN-ttQeP9DXyZn2pohiNRoVqivoQvV6zIgiBM9u8sr-xAbFMMtsRf3NN1g);">
+                        <div class="inner">
+                            <h2>Manage Inventory</h2>
+                            <a href="#">DISCOVER CASE</a>
+                        </div>
+                    </div>
+                    <!-- <div class="swiper-slide"
+                        data-background="https://i.ibb.co/KcVLJXWw/michael-soledad-WCf-Ch-KPD2eg-unsplash.jpg"
+                        style="background-image: url(https://i.ibb.co/KcVLJXWw/michael-soledad-WCf-Ch-KPD2eg-unsplash.jpg);">
+                        <div class="inner">
+                            <h2>PREMIUM</h2>
+                            <a href="#">DISCOVER CASE</a>
+                        </div>
+                    </div> -->
+                </div>
+                <!-- End Of Swiper -->
+                <div class="slide-progress">
+                    <span>01</span>
+                    <div class="swiper-pagination swiper-pagination-progressbar"><span
+                            class="swiper-pagination-progressbar-fill"></span></div>
+                    <span>03</span>
+                </div>
+                <!-- end of progress -->
+                <div class="swiper-button-prev">PREV</div>
+                <!-- end button-prev -->
+                <div class="swiper-button-next">NEXT</div>
+                <!-- end button-next -->
+            </div>
+        </section>
+        <!-- End of Carousel  -->
+
+
+        <!-- ========== FEATURE CARDS ========== -->
+        <section class="feature-cards"data-nav-contrast="light">
+            <div class="feature-cards-inner no-scrollbar">
+        
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        🤖
+                    </div>
+                    <h4>All-in-one Automation</h4>
+                    <p>
+                        DropShipSync centralizes product sourcing, order syncing, supplier updates, and inventory accuracy — all managed from
+                        one powerful dashboard.
+                    </p>
+                </div>
+        
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        💸
+                    </div>
+                    <h4>Free to start</h4>
+                    <p>
+                        Get started for free. Use the platform with core features
+                        and upgrade anytime as your business grows.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        🛒
+                    </div>
+                    <h4>Real-time Inventory Sync</h4>
+                    <p>
+                        Automatically sync inventory across suppliers and sales channels to prevent overselling and stock issues.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        🛍️
+                    </div>
+                    <h4>Faster Order Fulfillment</h4>
+                    <p>
+                    Orders are routed instantly to suppliers, reducing processing time and improving delivery speed for your customers.
+                    </p>
+                </div>
+        
+              
+        
+            </div>
+        </section>
+
+        <!-- animated shipping strip -->
+
+<section class="shipping-strip">
+    <div class="shipping-road">
+        <div class="road"></div>
+
+        <div class="package-wrap pkg-1">
+            <div class="speed-lines"><span></span><span></span><span></span></div>
+            <div class="package">
+                <div class="tape"></div>
+                <div class="tear"></div>
+            </div>
+        </div>
+
+        <div class="package-wrap pkg-2">
+            <div class="speed-lines"><span></span><span></span><span></span></div>
+            <div class="package">
+                <div class="tape"></div>
+                <div class="tear"></div>
+            </div>
+        </div>
+
+        <div class="package-wrap pkg-3">
+            <div class="speed-lines"><span></span><span></span><span></span></div>
+            <div class="package">
+                <div class="tape"></div>
+                <div class="tear"></div>
+            </div>
+        </div>
+
+        <div class="package-wrap pkg-4">
+            <div class="speed-lines"><span></span><span></span><span></span></div>
+            <div class="package">
+                <div class="tape"></div>
+                <div class="tear"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- ========== DASHBOARD SHOWCASE SECTION ========== -->
+<section class="dashboard-wrap">
+    <section class="dashboard-showcase">
+
+        <div class="dashboard-inner">
+
+            <!-- Content -->
+            <div class="dashboard-content">
+                <h2 class="dashboard-title">
+                    We offer an advanced<br>
+                    dropshipping management platform
+                </h2>
+
+                <p class="dashboard-sub">
+                    With DropShipSync, automate product sourcing, order syncing,
+                    and supplier data accuracy — all from a single dashboard.
+                </p>
+
+                <div class="dashboard-cta">
+                    <button class="btn-primary2">Learn more</button>
+                </div>
+            </div>
+
+            <!-- Dashboard visual -->
+            <div class="dashboard-visual reveal-dashboard">
+                <img src="./assets/Thumbnail.png" alt="Dashboard preview" />
+            </div>
+
+        </div>
+
+    </section>
+</section>
+
+
+
+
+
+<!-- Pricing Section -->
+<section class="pricing" aria-labelledby="pricing-title">
+    <div class="pricing-inner">
+
+        <!-- LEFT CONTENT -->
+        <div class="pricing-intro">
+            <h2 class="pricing-title" id="pricing-title">
+                Simple pricing<br>
+                for your Business
+            </h2>
+
+            <p class="pricing-sub">
+                DropShipSync offers flexible pricing designed to match your automation
+                needs — from startups syncing their first catalog to enterprise retailers
+                managing thousands of products and suppliers.
+            </p>
+
+            <!-- Billing toggle -->
+            <div class="billing-toggle" role="group" aria-label="Billing frequency">
+                <span>Bill Monthly</span>
+                <label class="switch">
+                    <input type="checkbox" id="billingToggle" aria-label="Toggle annual billing">
+                    <span class="slider"></span>
+                </label>
+                <span>Bill Annually</span>
+            </div>
+
+            <!-- Highlight card -->
+            <div class="pricing-note" role="note">
+                <div class="note-item">✔ Free 1 month trial for new users</div>
+                <div class="note-item">✔ Cancel anytime you want</div>
+
+                <button class="btn primary" id="openPricingModal">
+                    Full Pricing Comparison
+                </button>
+            </div>
+        </div>
+
+        <!-- RIGHT PRICING LIST -->
+        <div class="pricing-plans" aria-label="Pricing plans">
+
+            <!-- Free -->
+            <div class="plan-card collapsed" role="button" tabindex="0" aria-expanded="false">
+                <div class="plan-header">
+                    <span>Free Forever</span>
+                    <span class="chevron" aria-hidden="true"></span>
+                </div>
+
+                <div class="plan-content">
+                    <p class="plan-desc">
+                        Ideal for exploring DropShipSync with basic automation features.
+                    </p>
+
+                    <ul class="plan-features">
+                        <li>✔ 1 supplier feed</li>
+                        <li>✔ Manual sync</li>
+                        <li>✔ Community support</li>
+                    </ul>
+
+                    <div class="plan-footer">
+                        <span class="price">$0</span>
+                        <button class="btn secondary">Get started</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Starter -->
+            <div class="plan-card collapsed" role="button" tabindex="0" aria-expanded="false">
+                <div class="plan-header">
+                    <span>Starter</span>
+                    <span class="chevron" aria-hidden="true"></span>
+                </div>
+
+                <div class="plan-content">
+                    <p class="plan-desc">
+                        Perfect for small stores beginning to automate catalog syncing.
+                    </p>
+
+                    <ul class="plan-features">
+                        <li>✔ 1 supplier feed</li>
+                        <li>✔ 1 sales channel</li>
+                        <li>✔ Daily sync</li>
+                        <li>✔ Email support</li>
+                    </ul>
+
+                    <div class="plan-footer">
+                        <span class="price" data-monthly="29" data-yearly="24">
+                            $29 <small>/ month</small>
+                        </span>
+                        <button class="btn secondary">Start trial</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Growth (Active) -->
+            <div class="plan-card active" role="button" tabindex="0" aria-expanded="true">
+                <div class="plan-header">
+                    <span>
+                        Growth
+                        <small class="badge">most popular</small>
+                    </span>
+                    <span class="chevron" aria-hidden="true"></span>
+                </div>
+
+                <div class="plan-content">
+                    <p class="plan-desc">
+                        Built for scaling businesses that need reliable automation and
+                        flexibility as they grow.
+                    </p>
+
+                    <ul class="plan-features">
+                        <li>✔ 1 supplier feed</li>
+                        <li>✔ 1 channel</li>
+                        <li>✔ 1 daily sync</li>
+                        <li>✔ Priority email support</li>
+                        <li>✔ Add suppliers & channels anytime</li>
+                    </ul>
+
+                    <div class="plan-footer">
+                        <span class="price" data-monthly="99" data-yearly="79">
+                            $99 <small>/ month</small>
+                        </span>
+                        <button class="btn primary">Try 1 month</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Enterprise -->
+            <div class="plan-card collapsed" role="button" tabindex="0" aria-expanded="false">
+                <div class="plan-header">
+                    <span>Enterprise</span>
+                    <span class="chevron" aria-hidden="true"></span>
+                </div>
+
+                <div class="plan-content">
+                    <p class="plan-desc">
+                        Custom solutions for high-volume retailers and complex operations.
+                    </p>
+
+                    <ul class="plan-features">
+                        <li>✔ Unlimited suppliers</li>
+                        <li>✔ Unlimited channels</li>
+                        <li>✔ Real-time syncing</li>
+                        <li>✔ Dedicated account manager</li>
+                        <li>✔ SLA & priority onboarding</li>
+                    </ul>
+
+                    <div class="plan-footer">
+                        <span class="price">Custom</span>
+                        <button class="btn secondary">Contact sales</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- path to profitable section -->
+
+<section class="path-section" data-nav-contrast="light">
+    <div class="path-box">
+    <div class="path-container">
+
+        <header class="path-header reveal">
+            <h2>Your Path to Profitable E-commerce</h2>
+            <p>
+                Discover the hassle-free world of dropshipping. Focus on marketing and
+                customer satisfaction — we handle the rest.
+            </p>
+        </header>
+
+        <div class="path-steps">
+            <div class="path-card reveal" style="--delay: 0s">
+                <span class="step-badge">01</span>
+                <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df" alt="">
+                <h4>Customer Orders</h4>
+                <p>Customers shop your online store and place orders.</p>
+            </div>
+
+            <div class="path-card reveal" style="--delay: 0.15s">
+                <span class="step-badge">02</span>
+                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d" alt="">
+                <h4>Direct to Supplier</h4>
+                <p>Orders are automatically sent to your chosen suppliers.</p>
+            </div>
+
+            <div class="path-card reveal" style="--delay: 0.3s">
+                <span class="step-badge">03</span>
+                <img src="./assets/galen-crout-OJBtLgirz7A-unsplash.jpg" alt="">
+                <h4>Supplier Fulfillment</h4>
+                <p>Suppliers ship products directly to your customers.</p>
+            </div>
+
+            <div class="path-card reveal" style="--delay: 0.45s">
+                <span class="step-badge">04</span>
+                <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c" alt="">
+                <h4>Profit Keeps Coming</h4>
+                <p>You keep the difference between wholesale and retail price.</p>
+            </div>
+        </div>
+
+        <div class="path-cta reveal">
+            <a href="#" class="btn-primary">Get Started</a>
+        </div>
+
+    </div>
+    </div>
+</section>
+
+
+    </main>
+
+    <!-- ========== FOOTER (copied from contact page) ========== -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-inner">
+    
+            <!-- Brand -->
+            <div class="footer-brand">
+                <div class="logo">
+                    DROPSHIP <span>SYNC</span>
+                </div>
+                <p class="foot-note">
+                    From marketing to operational excellence, we help brands scale with confidence.
+                </p>
+    
+                <div class="footer-socials">
+                    <a href="#" aria-label="Instagram">
+                        <img src="./assets/icons8-insta-48.png" alt="">
+                    </a>
+                    <a href="#" aria-label="X">
+                        <img src="./assets/icons8-x-48(1).png" alt="">
+                    </a>
+                </div>
+            </div>
+    
+            <!-- Links -->
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#">Resources</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Documents</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-col">
+                <h4>Menu</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+    
+            <!-- Address -->
+            <div class="footer-col">
+                <h4>Office Location</h4>
+                <p class="footer-address">
+                    Address Line<br>
+                    Lorem Ipsum Dolore Sit Amet
+                </p>
+            </div>
+    
+            <!-- Map -->
+        <div class="footer-map-container">
+            <div class="map-card">
+                <div class="map-pin">📍</div>
+                <p class="map-title">Our Office</p>
+                <p class="map-address">
+                    Address Line<br>
+                    Lorem Ipsum Dolore Sit Amet
+                </p>
+                <a href="#" class="map-link">View on Google Maps</a>
+            </div>
+        </div>
+
+    
+        <div class="footer-bottom">
+            <p>© 2025 DropshipSync. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initFooterMap"></script>
+
+
+    <script src="./js/carousel.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+
+    <!-- <script type="module" src="./js/three-hero.js"></script> -->
+     <script src="./js/pricing-accordian.js"></script>
+     <script src="./js/footer-map.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>

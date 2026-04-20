@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | DropShip Sync</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/manrope@5.0.12/index.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.12/index.min.css">
+  <link rel="stylesheet" href="./css/00-base.css">
+  <link rel="stylesheet" href="./css/01-navbar.css">
+  <link rel="stylesheet" href="./css/02-hero.css">
+  <link rel="stylesheet" href="./css/03-components.css">
+  <link rel="stylesheet" href="./css/04-responsive.css">
+  <link rel="stylesheet" href="./css/08-footer.css">
+</head>
+
+<body>
+  <header class="navbar" role="navigation" aria-label="Primary">
+    <div class="nav-inner">
+      <div class="nav-left" style="display:flex;align-items:center;gap:12px;">
+        <a class="logo-img" href="./index.html">
+          <img src="./assets/dropship.png" alt="Dropship Sync Logo">
+        </a>
+      </div>
+
+      <!-- Desktop nav -->
+      <nav class="nav-menu" role="menubar" aria-label="Primary menu">
+        <a href="./index.html" role="menuitem">Home</a>
+        <a href="#" role="menuitem">About Us</a>
+        <!-- <a href="#" role="menuitem">Services</a> -->
+        <!-- <a href="#" role="menuitem">Features</a> -->
+        <a href="#" role="menuitem">Contact Us</a>
+      </nav>
+
+      <!-- Right actions + hamburger -->
+      <div class="nav-actions" style="display:flex;align-items:center;gap:10px;">
+        <!-- <button class="icon-btn" aria-label="Help">⚙️</button>
+        <button class="icon-btn" aria-label="Apps">⬜</button> -->
+        <button class="btn secondary">Log In</button>
+        <button class="btn primary">Sign Up</button>
+
+        <!-- FIXED HAMBURGER BUTTON (3 bars) -->
+        <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- mobile menu -->
+    <div id="mobileMenu" class="mobile-menu" role="dialog" aria-hidden="true" aria-label="Mobile navigation">
+      <nav>
+        <ul class="menu-list" id="mobileMenuList">
+          <!-- <li><button class="btn secondary" id="mobileLogin" aria-label="Log In" role="menuitem">Log In</button></li> -->
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="menu-cta">
+        <button class="btn secondary" id="mobileLogin">Log In</button>
+        <button class="btn primary" id="mobileSignup">Sign Up</button>
+      </div>
+
+    </div>
+  </header>
+
+
+  <section class="hero">
+    <div class="hero-inner">
+      <!-- <span class="pill2">Get Started</span> -->
+      <h1 class="contact-title">Get in touch with us.<br>We're here to assist you.</h1>
+      <form class="contact-form">
+        <div class="inputs">
+          <label>Full Name
+            <input class="input-underline" type="text" placeholder="Full Name" required>
+          </label>
+          <label>Email Address
+            <input class="input-underline" type="email" placeholder="Email Address" required>
+          </label>
+          <label>Phone Number (optional)
+            <input class="input-underline" type="tel" placeholder="Phone Number (optional)">
+          </label>
+        </div>
+        <label>What would you like to say ?
+          <textarea class="textarea-underline" rows="4" placeholder="Message" required></textarea>
+        </label>
+        <div class="form-row">
+          <button type="submit" class="btn-primary">Leave us a Message </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="info" data-nav-contrast="light">
+    <div class="info-inner compact">
+      <div class="info-left">
+        <div class="label">Contact Info</div>
+        <h2 class="info-title">We are always happy <br>to assist you</h2>
+      </div>
+
+      <div class="info-right">
+        <article class="info-card">
+          <h3 class="card-title">Email Address</h3>
+          <div class="card-divider"></div>
+          <p class="card-main">help@info.com</p>
+          <p class="card-sub">Assistance hours: Mon–Fri 6am–8pm EST</p>
+        </article>
+
+        <article class="info-card">
+          <h3 class="card-title">Number</h3>
+          <div class="card-divider"></div>
+          <p class="card-main">(808) 998-34256</p>
+          <p class="card-sub">Assistance hours: Mon–Fri 6am–8pm EST</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter" data-nav-contrast="light">
+    <div class="newsletter-inner">
+      <div>
+        <div class="newsletter-header">
+          <span class="pill blue">Subscribe to our Newsletter</span>
+          <img src="./assets/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI1LTA1L3NyLWltYWdlLTE4MDQyNS1qZW0xMS1zLTIwMF8xLnBuZw.png" alt="Newsletter illustration" class="newsletter-illustration">
+        </div>
+        <p class="subtext">Subscribe for Updates: Stay informed about the latest investor updates, financial results,
+          and announcements by subscribing to our newsletter.</p>
+      </div>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit" class="btn dark">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+  
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div class="logo">
+          DROPSHIP <span>SYNC</span>
+        </div>
+        <p class="foot-note">
+          From marketing to operational excellence, we help brands scale with confidence.
+        </p>
+  
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram">
+            <img src="./assets/icons8-insta-48.png" alt="">
+          </a>
+          <a href="#" aria-label="X">
+            <img src="./assets/icons8-x-48(1).png" alt="">
+          </a>
+        </div>
+      </div>
+  
+      <!-- Links -->
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#">Resources</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Documents</a></li>
+        </ul>
+      </div>
+  
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+  
+      <!-- Address -->
+      <div class="footer-col">
+        <h4>Office Location</h4>
+        <p class="footer-address">
+          Address Line<br>
+          Lorem Ipsum Dolore Sit Amet
+        </p>
+      </div>
+  
+      <!-- Map -->
+      <div class="footer-map-container">
+        <div class="map-card">
+          <div class="map-pin">📍</div>
+          <p class="map-title">Our Office</p>
+          <p class="map-address">
+            Address Line<br>
+            Lorem Ipsum Dolore Sit Amet
+          </p>
+          <a href="#" class="map-link">View on Google Maps</a>
+        </div>
+      </div>
+  
+  
+      <div class="footer-bottom">
+        <p>© 2025 DropshipSync. All rights reserved.</p>
+      </div>
+  </footer>
+
+  
+  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initFooterMap" async defer></script>
+  <script src="./js/footer-map.js"></script>
+  <script src="./js/script.js" defer></script>
+</body>
+
+</html>
